@@ -36,3 +36,5 @@ The standalone project contains 46,027 lines across 217 Lean source files for bo
 ## Attribution
 
 The finite-diagram reflection and descent argument builds on [Rachel Hunter’s proof of well-ordering for BMS](https://arxiv.org/abs/2307.04606). The BM4 array definitions, expansion combinatorics, arithmetic coding, and parts of the first-order logic library are adapted from EgoFakeFantasy and the contributors to [BMS-Well-Ordering-Lean](https://github.com/EgoFakeFantasy/BMS-Well-Ordering-Lean/tree/3a4a945fd8dfc32e608189aa1d70d7e42912d353). That project also proved the fixed-height direction by interpreting a set theory in Z₂. The proof here uses the reflecting-pair and certificate argument above. Copied sources retain their [Apache 2.0 license](Z2BM4/Source/Foundation/LICENSE) and [upstream notices](Z2BM4/Source/Foundation/NOTICE).
+
+The proof was heavily assisted by GPT-6.2 Astra.
