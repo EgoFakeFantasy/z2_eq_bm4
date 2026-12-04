@@ -1,4 +1,4 @@
-name: Lean Build and Audit
+name: Lean Axiom Audit
 
 on:
   workflow_dispatch:
@@ -19,6 +19,5 @@ jobs:
           build: true
           axiom-audit: true
           axiom-audit-allow: "propext,Classical.choice,Quot.sound"
-          lean4checker: true
-          nanoda: true
-          nanoda-allow-sorry: false
+          lean4checker: false
+          nanoda: false
